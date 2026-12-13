@@ -1,0 +1,78 @@
+{
+  "name": "cookiekit",
+  "version": "0.1.0",
+  "description": "Tiny, zero-dependency TypeScript toolkit for the Cookie Store API with typed codecs, document.cookie fallback, change subscriptions, an RFC 6265 parser/serializer and React 19 hooks.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Murat Yılmaz (https://github.com/yilmazmurad)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yilmazmurad/cookiekit.git"
+  },
+  "homepage": "https://github.com/yilmazmurad/cookiekit#readme",
+  "keywords": [
+    "cookie",
+    "cookies",
+    "cookie-store",
+    "cookiestore",
+    "document-cookie",
+    "rfc6265",
+    "react",
+    "hooks",
+    "ssr",
+    "web-platform"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "README.tr.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "jsdom": "^31.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  }
+}
